@@ -3,7 +3,7 @@
 
 package:
   name: r-pool
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e76b0bc2de0efae3c9fec71f0150ad5c6505151a039402bc45889d35de876ede
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
